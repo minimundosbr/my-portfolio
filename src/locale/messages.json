@@ -1,0 +1,7 @@
+{
+  "locale": "en",
+  "translations": {
+    "home.greeting": "Hi, I'm ",
+    "home.intro": "Full-stack developer, building fast, accessible, and user-friendly web applications with Angular. "
+  }
+}

@@ -9,6 +9,12 @@
     "portfolio": {
       "projectType": "application",
       "schematics": {},
+      "i18n": {
+        "sourceLocale": {"code": "en", "subPath": "en"},
+        "locales": {
+          "pt": {"translation": "src/locale/messages.pt.json", "subPath": "pt"}
+        }
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -29,7 +35,8 @@
             "outputMode": "static",
             "security": {
               "allowedHosts": []
-            }
+            },
+            "polyfills": ["@angular/localize/init"]
           },
           "configurations": {
             "production": {
@@ -45,12 +52,16 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "localize": true
             },
             "development": {
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "pt": {
+              "localize": ["pt"]
             }
           },
           "defaultConfiguration": "production"
@@ -63,6 +74,9 @@
             },
             "development": {
               "buildTarget": "portfolio:build:development"
+            },
+            "pt": {
+              "buildTarget": "portfolio:build:development,pt"
             }
           },
           "defaultConfiguration": "development"
