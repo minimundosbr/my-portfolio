@@ -2,6 +2,10 @@
   "locale": "en",
   "translations": {
     "home.greeting": "Hi, I'm ",
-    "home.intro": "Full-stack developer, building fast, accessible, and user-friendly web applications with Angular. "
+    "home.description": "Full-stack developer, building fast, accessible, and user-friendly web applications with Angular. ",
+    "about.title": "About Me",
+    "about.body": "Testing about me.",
+    "contact.title": "Contact me",
+    "contact.body": "Open to new opportunities. Reach me out on any of the channels below."
   }
 }

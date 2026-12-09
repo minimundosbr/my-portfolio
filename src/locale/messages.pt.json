@@ -2,6 +2,10 @@
   "locale": "pt",
   "translations": {
     "home.greeting": "Olá, me chamo",
-    "home.intro": "Desenvolvedor full-stack, construindo aplicações web rápidas, acessíveis e com interfaces amigáveis ao usuário com Angular."
+    "home.description": "Desenvolvedor full-stack, construindo aplicações web rápidas, acessíveis e com interfaces amigáveis ao usuário com Angular.",
+    "about.title": "Sobre mim",
+    "about.body": "Teste about me.",
+    "contact.title": "Contatos",
+    "contact.body": "Entre em contato comigo através dos seguintes meios."
   }
 }
