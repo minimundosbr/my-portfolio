@@ -4,8 +4,8 @@ import { EXPERIENCES } from './experience.data';
 @Component({
   selector: 'app-experience',
   template: `
-    <section id="experience" aria-labelledby="experience-heading" class="mx-auto max-w-7xl px-4 py-24">
-      <h2 id="experience-heading" class="text-3xl font-bold tracking-tight text-gray-900" i18n="@@experience.heading">
+    <section id="experience" aria-labelledby="experience-heading" class="mx-auto max-w-5xl px-6 py-24">
+      <h2 id="experience-heading" class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl" i18n="@@experience.heading">
         Experience
       </h2>
       <div class="mt-8 rounded-lg border border-slate-200 p-6 sm:p-8">
