@@ -4,7 +4,7 @@ import { Component } from '@angular/core';
   selector: 'app-contact',
   template: `
   <section id="contact" aria-labelledby="contact-title" class="mx-auto max-w-5xl px-6 py-24">
-    <h2 id="contact-title" class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl" i18n="@@contact.title">Contact Me</h2>
+    <h2 id="contact-title" class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl" i18n="@@contact.title">Contact me</h2>
     <p class="mt-4 text-lg text-slate-700" i18n="@@contact.body">Open to new opportunities. Reach me out on any of the channels below.</p>
     <ul class="mt-4 flex gap-6 text-sm font-medium">
       <li><a href="mailto:v.fogacadev@proton.me" class="text-indigo-700 hover:text-slate-700">Email</a></li>
