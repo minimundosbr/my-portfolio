@@ -17,6 +17,15 @@
     "nav.experience": "Experiência",
     "nav.projects": "Projetos",
     "nav.contact": "Contato",
-    "footer.builtWith": "Feito com Angular e Tailwind CSS."
+    "footer.builtWith": "Feito com Angular e Tailwind CSS.",
+    "experience.heading": "Experiência",
+    "experience.role1": "Cargo de teste 1",
+    "experience.company1": "Empresa 1",
+    "experience.period1": "jan 2020 - atual",
+    "experience.description1": "Testando a seção de experiência",
+    "experience.role2": "Cargo de teste 2",
+    "experience.company2": "Empresa 2",
+    "experience.period2": "fev 2018 - dez 2019",
+    "experience.description2": "Testando a seção de experiência"
   }
 }
