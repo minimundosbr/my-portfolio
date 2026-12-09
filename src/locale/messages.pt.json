@@ -10,6 +10,13 @@
     "projects.title": "Projetos",
     "projects.stack": "Tecnologias",
     "projects.repoLink": "Ver Repositório",
-    "projects.portfolio.description": "Meu projeto pessoal de portfólio mostrando meu trabalho e habilidades."
+    "projects.portfolio.description": "Meu projeto pessoal de portfólio mostrando meu trabalho e habilidades.",
+    "projects.project2.description": "Descrição do projeto 2",
+    "nav.label": "Main",
+    "nav.about": "Sobre mim",
+    "nav.experience": "Experiência",
+    "nav.projects": "Projetos",
+    "nav.contact": "Contato",
+    "footer.builtWith": "Feito com Angular e Tailwind CSS."
   }
 }

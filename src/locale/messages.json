@@ -10,7 +10,13 @@
     "projects.title": "Projects",
     "projects.stack": "Tech Stack",
     "projects.repoLink": "View Repo",
-    "projects.portfolio.description": "My personal portfolio project showcasing my work and skills."
-    
+    "projects.portfolio.description": "My personal portfolio project showcasing my work and skills.",
+    "projects.project2.description": "Description for project 2",
+    "nav.label": "Main",
+    "nav.about": "About me",
+    "nav.experience": "Experience",
+    "nav.projects": "Projects",
+    "nav.contact": "Contact me",
+    "footer.builtWith": "Built with Angular and Tailwind CSS."
   }
 }

@@ -14,7 +14,7 @@ export const PROJECTS: readonly Project[] = [
     },
     {
         name: 'Project 2',
-        description: $localize`Description for project 2`,
+        description: $localize`:@@projects.project2.description:Description for project 2`,
         stack: ['Angular', 'TypeScript'],
         repoUrl: 'https://github.com/minimundosbr/project2'
     }
