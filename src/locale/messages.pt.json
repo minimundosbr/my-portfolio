@@ -10,7 +10,7 @@
     "projects.title": "Projetos",
     "projects.stack": "Tecnologias",
     "projects.repoLink": "Ver Repositório",
-    "projects.portfolio.description": "Meu projeto pessoal de portfólio mostrando meu trabalho e habilidades.",
+    "projects.portfolio.description": "Este site. Angular com signals, zoneless, prerender estático, i18n e tailwindcss",
     "projects.project2.description": "Descrição do projeto 2",
     "nav.label": "Main",
     "nav.about": "Sobre mim",
