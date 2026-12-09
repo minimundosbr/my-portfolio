@@ -6,6 +6,11 @@
     "about.title": "About Me",
     "about.body": "Testing about me.",
     "contact.title": "Contact me",
-    "contact.body": "Open to new opportunities. Reach me out on any of the channels below."
+    "contact.body": "Open to new opportunities. Reach me out on any of the channels below.",
+    "projects.title": "Projects",
+    "projects.stack": "Tech Stack",
+    "projects.repoLink": "View Repo",
+    "projects.portfolio.description": "My personal portfolio project showcasing my work and skills."
+    
   }
 }

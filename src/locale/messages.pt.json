@@ -6,6 +6,10 @@
     "about.title": "Sobre mim",
     "about.body": "Teste about me.",
     "contact.title": "Contatos",
-    "contact.body": "Entre em contato comigo através dos seguintes meios."
+    "contact.body": "Entre em contato comigo através dos seguintes meios.",
+    "projects.title": "Projetos",
+    "projects.stack": "Tecnologias",
+    "projects.repoLink": "Ver Repositório",
+    "projects.portfolio.description": "Meu projeto pessoal de portfólio mostrando meu trabalho e habilidades."
   }
 }
