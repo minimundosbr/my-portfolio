@@ -2,14 +2,14 @@
   "locale": "en",
   "translations": {
     "home.greeting": "Hi, I'm",
-    "home.description": "Full-stack developer, building fast, accessible, and user-friendly web applications with Angular.",
-    "about.title": "About Me",
-    "about.body": "Testing about me.",
-    "contact.title": "Contact me",
-    "contact.body": "Open to new opportunities. Reach me out on any of the channels below.",
+    "home.description": "Full-stack developer, working mainly with C, C++ and Go for embedded systems and low-level programming, and building web interfaces with Angular, TypeScript and JS.",
+    "about.title": "About me",
+    "about.body": "I'm a software developer focused on embedded systems and low-level programming, working mainly with C, C++ and Go, and building web interfaces with Angular and TypeScript. I also have a background in Java, Python for automation and R for data analysis.",
+    "contact.title": "Let's talk",
+    "contact.body": "I'm open to new opportunities and always happy to talk about web development. Reach me on any of the channels below.",
     "projects.title": "Projects",
     "projects.stack": "Tech Stack",
-    "projects.repoLink": "View Repo",
+    "projects.repoLink": "View repository",
     "projects.portfolio.description": "This site. Angular with signals, zoneless, static prerender, i18n and tailwindcss",
     "projects.project2.description": "Description for project 2",
     "nav.label": "Main",
@@ -26,6 +26,14 @@
     "experience.role2": "Testing role 2",
     "experience.company2": "Company 2",
     "experience.period2": "Feb 2018 - Dec 2019",
-    "experience.description2": "Testing experience section"
+    "experience.description2": "Testing experience section",
+    "app.skipLink": "Skip to content",
+    "home.status": "Open to new opportunities",
+    "home.ctaProjects": "See my projects",
+    "home.ctaContact": "Get in touch",
+    "about.toolsTitle": "Main tools",
+    "about.availability": "I'm open to remote opportunities worldwide (no relocation required) and to on-site work in Sorocaba, SP, Brazil.",
+    "about.cta": "If you're looking for a developer for an open-source project or a professional role, or have an idea that needs to become real, get in touch.",
+    "about.otherToolsTitle": "Also worked with"
   }
 }

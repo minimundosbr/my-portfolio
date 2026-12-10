@@ -4,19 +4,32 @@ import { EXPERIENCES } from './experience.data';
 @Component({
   selector: 'app-experience',
   template: `
-    <section id="experience" aria-labelledby="experience-heading" class="mx-auto max-w-5xl px-6 py-24">
-      <h2 id="experience-heading" class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl" i18n="@@experience.heading">
+    <section
+      id="experience"
+      aria-labelledby="experience-heading"
+      class="mx-auto grid max-w-6xl gap-10 px-6 py-20 sm:py-28 lg:grid-cols-[1fr_2.5fr] lg:items-start lg:px-8"
+    >
+      <h2
+        id="experience-heading"
+        class="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:sticky lg:top-28"
+        i18n="@@experience.heading"
+      >
         Experience
       </h2>
-      <div class="mt-8 rounded-lg border border-slate-200 p-6 sm:p-8">
-        <ol class="relative border-l border-slate-200">
-          @for(exp of experiences; track $index) {
-            <li class="relative pb-10 pl-6 last:pb-0">
-              <span class="absolute -left-1.5 top-1.5 size-3 rounded-full bg-indigo-700" aria-hidden="true"> </span>
-                <p class="text-sm text-slate-500">{{ exp.period }}</p>
-                <h3 class="mt-1 text-lg font-semibold text-slate-900">{{ exp.role }}</h3>
-                <p class="text-sm font-medium text-slate-700">{{ exp.company }}</p>
-                <p class="mt-2 text-sm text-slate-700">{{ exp.description }}</p>
+      <div class="reveal rounded-2xl border border-border bg-card/70 p-6 sm:p-10">
+        <ol class="relative border-l border-border">
+          @for (exp of experiences; track $index) {
+            <li class="relative pb-12 pl-8 last:pb-0">
+              <span
+                class="absolute top-1.5 -left-1.5 size-3 rounded-full bg-accent ring-4 ring-card"
+                aria-hidden="true"
+              ></span>
+              <p class="text-sm font-medium text-accent">{{ exp.period }}</p>
+              <h3 class="mt-2 text-xl font-semibold text-foreground">{{ exp.role }}</h3>
+              <p class="mt-1 text-base font-medium text-muted-foreground">{{ exp.company }}</p>
+              <p class="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
+                {{ exp.description }}
+              </p>
             </li>
           }
         </ol>
