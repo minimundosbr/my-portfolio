@@ -30,6 +30,18 @@ import { EXPERIENCES } from './experience.data';
               <p class="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
                 {{ exp.description }}
               </p>
+              @if (exp.highlights; as highlights) {
+                <ul
+                  class="mt-4 max-w-2xl list-disc space-y-2 pl-5 leading-relaxed text-muted-foreground marker:text-accent"
+                >
+                  @for (item of highlights; track item.label) {
+                    <li>
+                      <strong class="font-semibold text-foreground">{{ item.label }}:</strong>
+                      {{ item.text }}
+                    </li>
+                  }
+                </ul>
+              }
             </li>
           }
         </ol>

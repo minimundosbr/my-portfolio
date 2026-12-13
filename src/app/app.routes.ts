@@ -1,5 +1,9 @@
 import { Routes } from '@angular/router';
 
 export const routes: Routes = [
-    {path: '', loadComponent: () => import('./pages/home/home').then((m) => m.Home)},
+  {
+    path: '',
+    title: $localize`:@@meta.title:Victor Fogaça · Full-stack developer`,
+    loadComponent: () => import('./pages/home/home').then((m) => m.Home),
+  },
 ];

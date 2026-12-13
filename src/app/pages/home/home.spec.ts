@@ -20,4 +20,10 @@ describe('Home', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should set a single meta description', () => {
+    const tags = document.head.querySelectorAll<HTMLMetaElement>('meta[name="description"]');
+    expect(tags.length).toBe(1);
+    expect(tags[0].content).toContain('Victor Fogaça');
+  });
 });

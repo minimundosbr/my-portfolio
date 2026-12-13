@@ -65,6 +65,17 @@ import { Component } from '@angular/core';
                 }
               </ul>
             </div>
+            <div>
+              <h3
+                class="text-sm font-semibold tracking-wide text-foreground uppercase"
+                i18n="@@about.learningTitle"
+              >
+                Currently studying
+              </h3>
+              <p class="mt-4 text-sm leading-relaxed text-muted-foreground" i18n="@@about.learning">
+                CS50x 2026, Harvard's introduction to computer science
+              </p>
+            </div>
           </div>
         </div>
       </div>

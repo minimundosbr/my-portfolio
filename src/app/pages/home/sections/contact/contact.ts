@@ -22,8 +22,8 @@ import { Component } from '@angular/core';
           class="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-muted-foreground"
           i18n="@@contact.body"
         >
-          I'm open to new opportunities and always happy to talk about web development. Reach me on
-          any of the channels below.
+          I'm open to new opportunities and always happy to talk about embedded systems, back-end
+          and web development. Reach me on any of the channels below.
         </p>
 
         <ul class="mt-10 flex flex-wrap justify-center gap-4 text-sm font-semibold">
