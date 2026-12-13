@@ -1,59 +1,80 @@
-# Portfolio
+# Victor Fogaça's portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+🇺🇸 English | 🇧🇷 [Português](README.pt-br.md)
 
-## Development server
+My personal website: who I am, where I have worked, what I have built and how to reach me. It is a static Angular site in English and Portuguese, with a look inspired by the rhythm game osu!.
 
-To start a local development server, run:
+![Home page in dark mode](docs/preview.png)
 
-```bash
-ng serve
-```
+## Features
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Two languages:** each one is built as its own static page (`/en/` and `/pt/`). On Vercel, `/` redirects based on the browser language.
+- **Light and dark mode:** follows the system on the first visit, then remembers the visitor's choice.
+- **osu!-style details:** a cursor trail, hit circles that show up near the mouse and can be clicked, and approach rings on cards and buttons.
+- **Reduced motion:** the animations are turned off for visitors who ask their system for less motion, and the mouse effects are also off on touch screens.
 
-## Code scaffolding
+## Tech stack
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- [Angular 22](https://angular.dev): signals, zoneless, static prerendering and built-in i18n
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS 4](https://tailwindcss.com)
+- [Vitest](https://vitest.dev) for unit tests
+- [Vercel](https://vercel.com) for hosting
 
-```bash
-ng generate component component-name
-```
+## Running locally
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+You need Node.js 26 (see [.nvmrc](.nvmrc)). Versions 22.22.3+ and 24.15+ are also supported by the Angular CLI.
 
 ```bash
-ng build
+git clone https://github.com/minimundosbr/my-portfolio.git
+cd my-portfolio
+npm ci
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Then open <http://localhost:4200>.
 
-## Running unit tests
+| Command                           | What it does                                         |
+| --------------------------------- | ---------------------------------------------------- |
+| `npm start`                       | Development server in English                        |
+| `npm start -- --configuration=pt` | Development server in Portuguese                     |
+| `npm run build`                   | Production build of both languages, in `dist/`       |
+| `npm test`                        | Unit tests (add `-- --watch=false` to run them once) |
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+The development server runs one language at a time, so the language button only works in the production build.
 
-```bash
-ng test
+> **Windows:** if the tests fail with "Vitest failed to find the runner", the terminal was opened with a lowercase drive letter. Run `cd C:\path\to\my-portfolio`, with an uppercase `C:`, and try again.
+
+## Project structure
+
+```
+src/
+├── app/
+│   ├── layout/             # Header, footer, background, theme toggle and mouse effects
+│   └── pages/home/sections # Hero, about, experience, projects and contact
+├── locale/                 # English and Portuguese texts
+└── styles.css              # Colors for both themes and shared styles
 ```
 
-## Running end-to-end tests
+## Updating the content
 
-For end-to-end (e2e) testing, run:
+| To change       | Edit                                                                            |
+| --------------- | ------------------------------------------------------------------------------- |
+| Work experience | [experience.data.ts](src/app/pages/home/sections/experience/experience.data.ts) |
+| Projects        | [projects.data.ts](src/app/pages/home/sections/projects/projects.data.ts)       |
+| Contact links   | [site-links.ts](src/app/layout/site-links.ts)                                   |
+| Colors          | [styles.css](src/styles.css)                                                    |
 
-```bash
-ng e2e
-```
+Every text has an id, such as `@@about.title`. When you add or change one, update the same id in [messages.json](src/locale/messages.json) and [messages.pt.json](src/locale/messages.pt.json). The build warns when a Portuguese translation is missing.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Deployment
 
-## Additional Resources
+Vercel publishes a new version on every merge to `main`. The build and the language redirect are set in [vercel.json](vercel.json).
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Contact
+
+[Email](mailto:v.fogacadev@proton.me) · [LinkedIn](https://www.linkedin.com/in/victor-hugo-araujo-fogaca/) · [X](https://x.com/minimundos_dev) · [Instagram](https://www.instagram.com/minimundos.dev/)
+
+---
+
+This is a personal project and is not affiliated with osu! or ppy Pty Ltd.
