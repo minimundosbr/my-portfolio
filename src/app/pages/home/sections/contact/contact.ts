@@ -25,7 +25,7 @@ import { CONTACT_URLS } from '../../../../layout/site-links';
             and web development. Reach me on any of these channels.
           </p>
         </div>
-        <ul class="flex shrink-0 flex-wrap gap-5 text-lg font-bold">
+        <ul class="flex shrink-0 flex-wrap gap-5 xl:max-w-lg xl:justify-end text-lg font-bold">
           <li>
             <a
               [href]="urls.email"
@@ -71,6 +71,41 @@ import { CONTACT_URLS } from '../../../../layout/site-links';
                 />
               </svg>
               LinkedIn
+            </a>
+          </li>
+          <li>
+            <a
+              [href]="urls.x"
+              class="approach inline-flex min-h-14 items-center gap-3 rounded-full border border-border px-8 text-foreground transition-colors duration-200 hover:text-accent"
+            >
+              <svg class="size-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"
+                />
+              </svg>
+              X
+            </a>
+          </li>
+          <li>
+            <a
+              [href]="urls.instagram"
+              class="approach inline-flex min-h-14 items-center gap-3 rounded-full border border-border px-8 text-foreground transition-colors duration-200 hover:text-accent"
+            >
+              <svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17.5 6.5h.01" />
+              </svg>
+              Instagram
             </a>
           </li>
         </ul>

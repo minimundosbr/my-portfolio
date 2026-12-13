@@ -45,6 +45,8 @@ import { CONTACT_URLS, NAV_LINKS, SOURCE_URL } from '../site-links';
             <li><a [href]="contact.email" [class]="linkClass">Email</a></li>
             <li><a [href]="contact.github" [class]="linkClass">GitHub</a></li>
             <li><a [href]="contact.linkedin" [class]="linkClass">LinkedIn</a></li>
+            <li><a [href]="contact.x" [class]="linkClass">X</a></li>
+            <li><a [href]="contact.instagram" [class]="linkClass">Instagram</a></li>
           </ul>
         </div>
 

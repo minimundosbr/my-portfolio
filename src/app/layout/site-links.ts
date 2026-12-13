@@ -10,6 +10,8 @@ export const CONTACT_URLS = {
   email: 'mailto:v.fogacadev@proton.me',
   github: 'https://github.com/minimundosbr',
   linkedin: 'https://www.linkedin.com/in/victor-hugo-araujo-fogaca/',
+  x: 'https://x.com/minimundos_dev',
+  instagram: 'https://www.instagram.com/minimundos.dev/',
 } as const;
 
 export const SOURCE_URL = 'https://github.com/minimundosbr/my-portfolio';
