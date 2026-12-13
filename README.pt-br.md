@@ -4,6 +4,8 @@
 
 Meu site pessoal: quem eu sou, onde trabalhei, o que já construí e como falar comigo. É um site estático em Angular, em inglês e português, com visual inspirado no jogo de ritmo osu!.
 
+**Site no ar:** <https://portfolio-minimundos.vercel.app>
+
 ![Página inicial no modo escuro](docs/preview.png)
 
 ## Funcionalidades

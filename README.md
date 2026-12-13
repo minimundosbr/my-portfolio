@@ -4,6 +4,8 @@
 
 My personal website: who I am, where I have worked, what I have built and how to reach me. It is a static Angular site in English and Portuguese, with a look inspired by the rhythm game osu!.
 
+**Live site:** <https://portfolio-minimundos.vercel.app>
+
 ![Home page in dark mode](docs/preview.png)
 
 ## Features
