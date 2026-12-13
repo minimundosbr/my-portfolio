@@ -4,17 +4,19 @@ import { Component } from '@angular/core';
   selector: 'app-about',
   template: `
     <section id="about" aria-labelledby="about-title" class="border-y border-border/60 bg-card/50">
-      <div class="mx-auto max-w-6xl px-6 py-20 sm:py-28 lg:px-8">
-        <div class="reveal grid gap-10 md:grid-cols-[2fr_1fr]">
+      <div class="gutter py-24 lg:py-32">
+        <div class="reveal grid gap-12 lg:grid-cols-[1.6fr_1fr] xl:gap-20">
           <div>
             <h2
               id="about-title"
-              class="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl"
+              class="text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl xl:text-6xl"
               i18n="@@about.title"
             >
               About me
             </h2>
-            <div class="mt-6 space-y-4 text-lg leading-relaxed text-muted-foreground">
+            <div
+              class="mt-8 space-y-6 text-xl leading-relaxed 2xl:text-2xl 2xl:leading-relaxed text-muted-foreground"
+            >
               <p i18n="@@about.body">
                 I'm a software developer focused on embedded systems and low-level programming,
                 working mainly with C, C++ and Go, and building web interfaces with Angular and
@@ -32,33 +34,30 @@ import { Component } from '@angular/core';
             </div>
           </div>
 
-          <div class="space-y-6 self-start rounded-2xl border border-border bg-card/70 p-6">
+          <div
+            class="space-y-10 self-start rounded-3xl border border-border bg-card/70 p-8 xl:p-10"
+            data-card
+          >
             <div>
-              <h3
-                class="text-sm font-semibold tracking-wide text-foreground uppercase"
-                i18n="@@about.toolsTitle"
-              >
+              <h3 class="text-lg font-extrabold text-foreground" i18n="@@about.toolsTitle">
                 Main tools
               </h3>
-              <ul class="mt-4 flex flex-wrap gap-2">
+              <ul class="mt-4 flex flex-wrap gap-3">
                 @for (tool of mainTools; track tool) {
-                  <li class="rounded-full bg-accent-soft px-3 py-1 text-sm font-medium text-accent">
+                  <li class="rounded-full bg-accent-soft px-5 py-2 text-lg font-bold text-accent">
                     {{ tool }}
                   </li>
                 }
               </ul>
             </div>
             <div>
-              <h3
-                class="text-sm font-semibold tracking-wide text-foreground uppercase"
-                i18n="@@about.otherToolsTitle"
-              >
+              <h3 class="text-lg font-extrabold text-foreground" i18n="@@about.otherToolsTitle">
                 Also worked with
               </h3>
-              <ul class="mt-4 flex flex-wrap gap-2">
+              <ul class="mt-4 flex flex-wrap gap-3">
                 @for (tool of otherTools; track tool) {
                   <li
-                    class="rounded-full border border-border px-3 py-1 text-sm font-medium text-muted-foreground"
+                    class="rounded-full border border-border px-5 py-2 text-lg font-semibold text-muted-foreground"
                   >
                     {{ tool }}
                   </li>
@@ -66,13 +65,10 @@ import { Component } from '@angular/core';
               </ul>
             </div>
             <div>
-              <h3
-                class="text-sm font-semibold tracking-wide text-foreground uppercase"
-                i18n="@@about.learningTitle"
-              >
+              <h3 class="text-lg font-extrabold text-foreground" i18n="@@about.learningTitle">
                 Currently studying
               </h3>
-              <p class="mt-4 text-sm leading-relaxed text-muted-foreground" i18n="@@about.learning">
+              <p class="mt-4 text-lg leading-relaxed text-muted-foreground" i18n="@@about.learning">
                 CS50x 2026, Harvard's introduction to computer science
               </p>
             </div>
