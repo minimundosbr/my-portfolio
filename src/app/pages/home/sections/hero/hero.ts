@@ -7,25 +7,25 @@ import { RouterLink } from '@angular/router';
   template: `
     <section
       aria-labelledby="hero-title"
-      class="mx-auto grid max-w-6xl items-center gap-16 px-6 pt-20 pb-24 sm:pt-28 lg:min-h-[calc(100dvh-5rem)] lg:px-8 lg:py-16 xl:grid-cols-2"
+      class="gutter grid items-center gap-16 pt-20 pb-24 sm:pt-28 lg:min-h-[calc(100dvh-5rem)] lg:py-16 xl:grid-cols-[1.1fr_1fr] 2xl:gap-24"
     >
       <div>
         <p
-          class="inline-flex items-center gap-2 rounded-full border border-border bg-card/70 px-3 py-1 text-sm text-muted-foreground"
+          class="inline-flex items-center gap-2 rounded-full border border-border bg-card/70 px-4 py-1.5 text-base font-semibold text-muted-foreground"
         >
           <span class="size-2 rounded-full bg-emerald-500" aria-hidden="true"></span>
           <span i18n="@@home.status">Open to new opportunities</span>
         </p>
 
-        <p class="mt-8 text-lg font-medium text-accent" i18n="@@home.greeting">Hi, I'm</p>
+        <p class="mt-8 text-2xl font-bold text-accent" i18n="@@home.greeting">Hi, I'm</p>
         <h1
           id="hero-title"
-          class="mt-2 text-5xl font-bold tracking-tight text-foreground sm:text-6xl lg:text-7xl"
+          class="mt-2 text-6xl font-black tracking-tight text-foreground sm:text-7xl lg:text-8xl 2xl:text-9xl"
         >
           Victor Fogaça
         </h1>
         <p
-          class="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl"
+          class="mt-6 max-w-[60ch] text-xl leading-relaxed text-muted-foreground 2xl:text-2xl"
           i18n="@@home.description"
         >
           Full-stack developer, working mainly with C, C++ and Go for embedded systems and low-level
@@ -36,7 +36,7 @@ import { RouterLink } from '@angular/router';
           <a
             routerLink="/"
             fragment="projects"
-            class="inline-flex min-h-11 items-center rounded-full bg-accent px-6 text-sm font-semibold text-on-accent shadow-sm transition duration-200 hover:opacity-90"
+            class="approach inline-flex min-h-14 items-center rounded-full bg-accent px-8 text-lg font-bold text-on-accent shadow-sm"
             i18n="@@home.ctaProjects"
           >
             See my projects
@@ -44,7 +44,7 @@ import { RouterLink } from '@angular/router';
           <a
             routerLink="/"
             fragment="contact"
-            class="inline-flex min-h-11 items-center rounded-full border border-border bg-card/70 px-6 text-sm font-semibold text-foreground transition-colors duration-200 hover:border-accent hover:text-accent"
+            class="approach inline-flex min-h-14 items-center rounded-full border border-border bg-card/70 px-8 text-lg font-bold text-foreground transition-colors duration-200 hover:text-accent"
             i18n="@@home.ctaContact"
           >
             Get in touch
@@ -56,6 +56,7 @@ import { RouterLink } from '@angular/router';
       <div
         class="hidden overflow-hidden rounded-2xl border border-border bg-card/80 shadow-xl shadow-glow-1 xl:block"
         aria-hidden="true"
+        data-card
       >
         <div class="flex items-center gap-2 border-b border-border px-4 py-3">
           <span class="size-3 rounded-full bg-red-400"></span>
@@ -64,11 +65,11 @@ import { RouterLink } from '@angular/router';
           <span class="ml-3 font-mono text-xs text-muted-foreground">victor.go</span>
         </div>
         <pre
-          class="p-6 font-mono text-[13px] leading-7 text-foreground"
+          class="p-6 font-mono text-[13px] leading-8 2xl:text-base 2xl:leading-10 text-foreground"
         ><code><span class="text-accent">var</span> victor = Developer&#123;
-  Focus:     []<span class="text-accent">string</span>&#123;<span class="text-emerald-700 dark:text-emerald-300">"embedded"</span>, <span class="text-emerald-700 dark:text-emerald-300">"low-level"</span>, <span class="text-emerald-700 dark:text-emerald-300">"web"</span>&#125;,
-  Languages: []<span class="text-accent">string</span>&#123;<span class="text-emerald-700 dark:text-emerald-300">"C"</span>, <span class="text-emerald-700 dark:text-emerald-300">"C++"</span>, <span class="text-emerald-700 dark:text-emerald-300">"Go"</span>, <span class="text-emerald-700 dark:text-emerald-300">"TypeScript"</span>&#125;,
-  Location:  <span class="text-emerald-700 dark:text-emerald-300">"Sorocaba, SP"</span>,
+  Focus:     []<span class="text-accent">string</span>&#123;<span class="text-accent-2">"embedded"</span>, <span class="text-accent-2">"low-level"</span>, <span class="text-accent-2">"web"</span>&#125;,
+  Languages: []<span class="text-accent">string</span>&#123;<span class="text-accent-2">"C"</span>, <span class="text-accent-2">"C++"</span>, <span class="text-accent-2">"Go"</span>, <span class="text-accent-2">"TypeScript"</span>&#125;,
+  Location:  <span class="text-accent-2">"Sorocaba, SP"</span>,
   Remote:    <span class="text-accent">true</span>,
 &#125;</code></pre>
       </div>

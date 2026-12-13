@@ -19,17 +19,17 @@ export const PROJECTS: readonly Project[] = [
     repoUrl: 'https://github.com/minimundosbr/my-portfolio',
   },
   {
+    name: 'osu! Map Collections',
+    description: $localize`:@@projects.osuCollections.description:Website for sharing osu! map collections and tournament pools, merging them with your own collection.db and downloading the missing maps. I work on it as a developer: I refactor, organize and simplify the codebase so new contributors can read it easily, and I add features where I see an opportunity.`,
+    stack: ['JavaScript', 'HTML', 'CSS'],
+    siteUrl: 'https://osu-map-collections.vercel.app/',
+  },
+  {
     name: 'animeGo-cli',
     description: $localize`:@@projects.animego.description:Terminal app to search for anime, watch episodes in an external player (mpv) and sync progress with AniList. Built with Clean Architecture; the domain layer is done and the use cases are in progress.`,
     stack: ['Go'],
     status: 'wip',
     repoUrl: 'https://github.com/minimundosbr/animeGo-cli',
-  },
-  {
-    name: 'osu! Map Collections',
-    description: $localize`:@@projects.osuCollections.description:Website for sharing osu! map collections and tournament pools, merging them with your own collection.db and downloading the missing maps. I work on it as a developer: I refactor, organize and simplify the codebase so new contributors can read it easily, and I add features where I see an opportunity.`,
-    stack: ['JavaScript', 'HTML', 'CSS'],
-    siteUrl: 'https://osu-map-collections.vercel.app/',
   },
   {
     name: 'osu-treino',

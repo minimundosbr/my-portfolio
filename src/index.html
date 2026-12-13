@@ -5,15 +5,29 @@
     <title>Victor Fogaça · Full-stack developer</title>
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Victor Fogaça, full-stack developer building fast and accessible web applications with Angular." />
-    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Victor Fogaça, full-stack developer working with C, C++ and Go in embedded systems and back-end, and building web interfaces with Angular and TypeScript." />
+    <meta name="theme-color" content="#fff3f9" media="(prefers-color-scheme: light)" data-theme-color="light" />
+    <meta name="theme-color" content="#24103a" media="(prefers-color-scheme: dark)" data-theme-color="dark" />
+    <script>
+      // Runs before first paint so the page never flashes the wrong theme (see theme.ts).
+      (function () {
+        var saved = null;
+        try {
+          saved = localStorage.getItem('theme');
+        } catch (e) {}
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute(
+          'data-theme',
+          saved === 'light' || saved === 'dark' ? saved : dark ? 'dark' : 'light',
+        );
+      })();
+    </script>
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&display=swap"
     />
   </head>
   <body>

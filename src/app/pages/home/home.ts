@@ -17,7 +17,7 @@ export class Home {
     // index.html is not localized, so the description is set here at prerender time.
     inject(Meta).updateTag({
       name: 'description',
-      content: $localize`:@@meta.description:Victor Fogaça, full-stack developer building fast and accessible web applications with Angular.`,
+      content: $localize`:@@meta.description:Victor Fogaça, full-stack developer working with C, C++ and Go in embedded systems and back-end, and building web interfaces with Angular and TypeScript.`,
     });
   }
 }

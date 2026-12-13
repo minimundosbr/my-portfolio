@@ -1,30 +1,37 @@
 import { Component, LOCALE_ID, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { NAV_LINKS } from '../site-links';
+import { ThemeToggle } from '../theme-toggle/theme-toggle';
 
 @Component({
   selector: 'app-header',
-  imports: [RouterLink],
+  imports: [RouterLink, ThemeToggle],
   template: `
     <header class="sticky top-0 z-40 border-b border-border/70 bg-background/75 backdrop-blur-md">
       <div
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 py-3 lg:px-8"
+        class="gutter flex flex-wrap items-center justify-between gap-x-8 gap-y-1 py-3 lg:flex-nowrap lg:py-4"
       >
-        <a routerLink="/" class="font-display text-lg font-semibold tracking-tight text-foreground">
+        <a
+          routerLink="/"
+          class="font-display text-2xl font-extrabold tracking-tight whitespace-nowrap text-foreground xl:text-3xl"
+        >
           Victor Fogaça
         </a>
 
         <nav
-          class="w-full max-md:order-last md:w-auto"
+          class="w-full max-lg:order-last lg:w-auto lg:flex-1"
           aria-label="Main"
           i18n-aria-label="@@nav.label"
         >
-          <ul class="-mx-3 flex flex-wrap text-sm text-muted-foreground md:mx-0">
+          <ul
+            class="flex flex-wrap justify-between text-base font-bold text-muted-foreground sm:text-lg lg:justify-evenly xl:text-xl"
+          >
             @for (link of links; track link.fragment) {
               <li>
                 <a
                   routerLink="/"
                   [fragment]="link.fragment"
-                  class="inline-flex min-h-11 items-center px-3 whitespace-nowrap transition-colors duration-200 hover:text-foreground"
+                  class="inline-flex min-h-11 items-center px-1 whitespace-nowrap sm:px-3 transition-colors duration-200 hover:text-foreground"
                 >
                   {{ link.label }}
                 </a>
@@ -33,14 +40,17 @@ import { RouterLink } from '@angular/router';
           </ul>
         </nav>
 
-        <a
-          [href]="otherLanguage.href"
-          [attr.hreflang]="otherLanguage.code"
-          [attr.lang]="otherLanguage.code"
-          class="inline-flex min-h-11 items-center rounded-full border border-border px-4 text-sm font-medium text-foreground transition-colors duration-200 hover:border-accent hover:text-accent"
-        >
-          {{ otherLanguage.label }}
-        </a>
+        <div class="flex items-center gap-2">
+          <app-theme-toggle />
+          <a
+            [href]="otherLanguage.href"
+            [attr.hreflang]="otherLanguage.code"
+            [attr.lang]="otherLanguage.code"
+            class="inline-flex min-h-11 items-center rounded-full border border-border px-5 text-base font-bold text-foreground lg:text-lg transition-colors duration-200 hover:border-accent hover:text-accent"
+          >
+            {{ otherLanguage.label }}
+          </a>
+        </div>
       </div>
     </header>
   `,
@@ -48,12 +58,7 @@ import { RouterLink } from '@angular/router';
 export class Header {
   private readonly locale = inject(LOCALE_ID);
 
-  protected readonly links = [
-    { fragment: 'about', label: $localize`:@@nav.about:About me` },
-    { fragment: 'experience', label: $localize`:@@nav.experience:Experience` },
-    { fragment: 'projects', label: $localize`:@@nav.projects:Projects` },
-    { fragment: 'contact', label: $localize`:@@nav.contact:Contact me` },
-  ] as const;
+  protected readonly links = NAV_LINKS;
 
   protected readonly otherLanguage = this.locale.startsWith('pt')
     ? { code: 'en', label: 'English', href: '/en/' }

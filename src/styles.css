@@ -1,45 +1,50 @@
 @import 'tailwindcss';
 
+/* The theme is set on <html data-theme> (see index.html and theme.ts), not by the OS alone. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
 /*
  * Design tokens.
  * Components use semantic names (bg-background, text-muted-foreground...)
  * so light and dark mode change here only, never in the templates.
  */
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
-  --background: #fafafa;
-  --foreground: #18181b;
-  --muted-foreground: #52525b;
+  --background: #fff3f9;
+  --foreground: #2a1233;
+  --muted-foreground: #5b4565;
   --card: #ffffff;
-  --border: #e4e4e7;
-  --accent: #1d4ed8;
+  --border: #f3cfe1;
+  --accent: #a50e53;
   --on-accent: #ffffff;
-  --accent-soft: #dbeafe;
-  --glow-1: rgb(147 197 253 / 0.45);
-  --glow-2: rgb(196 181 253 / 0.35);
-  --dot: rgb(24 24 27 / 0.07);
+  --accent-soft: #ffe0ee;
+  --accent-2: #0b63a8;
+  --accent-3: #6a3fd0;
+  --glow-1: rgb(255 102 171 / 0.24);
+  --glow-2: rgb(136 102 238 / 0.2);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0b0b0f;
-    --foreground: #f4f4f5;
-    --muted-foreground: #a1a1aa;
-    --card: #131318;
-    --border: #27272a;
-    --accent: #93c5fd;
-    --on-accent: #0b0b0f;
-    --accent-soft: rgb(147 197 253 / 0.12);
-    --glow-1: rgb(37 99 235 / 0.22);
-    --glow-2: rgb(124 58 237 / 0.16);
-    --dot: rgb(244 244 245 / 0.06);
-  }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --background: #24103a;
+  --foreground: #fff5fa;
+  --muted-foreground: #dccbe7;
+  --card: #35194f;
+  --border: #643a86;
+  --accent: #ff9ccb;
+  --on-accent: #2b0a20;
+  --accent-soft: rgb(255 102 171 / 0.16);
+  --accent-2: #7dd3ff;
+  --accent-3: #b79bff;
+  --glow-1: rgb(255 102 171 / 0.22);
+  --glow-2: rgb(124 77 255 / 0.28);
 }
 
 @theme inline {
-  --font-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Nunito', ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -49,15 +54,65 @@
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-2: var(--accent-2);
   --color-glow-1: var(--glow-1);
   --color-glow-2: var(--glow-2);
-  --color-dot: var(--dot);
+}
+
+/* Side gutters shared by every full-width section. */
+@utility gutter {
+  padding-inline: clamp(1.25rem, 5vw, 6rem);
+}
+
+/*
+ * osu! approach ring: on hover, an outline closes in on the element and becomes
+ * its border. With reduced motion it just shows the final border.
+ */
+@utility approach {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border: 2px solid var(--accent);
+    border-radius: inherit;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  &:focus-visible::after {
+    opacity: 1;
+  }
+
+  @media (hover: hover) {
+    &:hover::after {
+      opacity: 1;
+      box-shadow: 0 0 0.75rem var(--glow-1);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &:focus-visible::after {
+      animation: approach 450ms ease-out;
+    }
+
+    @media (hover: hover) {
+      &:hover::after {
+        animation: approach 450ms ease-out;
+      }
+    }
+  }
 }
 
 @layer base {
   html {
     /* Keeps anchored sections clear of the sticky header. */
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 9rem;
+
+    @media (width >= 64rem) {
+      scroll-padding-top: 6.5rem;
+    }
   }
 
   body {
@@ -73,6 +128,11 @@
 
   p {
     text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--on-accent);
   }
 
   :focus-visible {
@@ -110,6 +170,21 @@
   }
   to {
     transform: translate3d(6%, 8%, 0) scale(1.1);
+  }
+}
+
+@keyframes approach {
+  from {
+    inset: -1.25rem;
+    opacity: 0;
+  }
+  75% {
+    inset: -2px;
+    opacity: 1;
+    box-shadow: none;
+  }
+  85% {
+    box-shadow: 0 0 1.5rem var(--accent);
   }
 }
 
